@@ -107,6 +107,7 @@ modules:
     notify: true
     system:
       install:
+        - me.proton.Lumo
         - ai.lmstudio.lm-studio
         - ch.protonmail.protonmail-bridge
         - com.bitwarden.desktop
